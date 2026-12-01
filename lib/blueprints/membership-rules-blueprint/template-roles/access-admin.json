@@ -1,0 +1,4 @@
+{
+  "label": "Access Admin",
+  "description": "Service desk: adds membership rules for unmatched profile values, previews a user's access and grants temporary roles"
+}

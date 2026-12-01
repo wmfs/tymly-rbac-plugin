@@ -1,0 +1,9 @@
+{
+  "role": "financeOfficer",
+  "attribute": "title",
+  "priority": 200,
+  "match": {
+    "regex": ["Finance Officer$"],
+    "prefix": ["Accounts "]
+  }
+}

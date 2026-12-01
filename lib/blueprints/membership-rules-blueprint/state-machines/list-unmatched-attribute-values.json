@@ -1,0 +1,15 @@
+{
+  "Comment": "List profile values no membership rule matches",
+  "name": "List profile values no membership rule matches",
+  "version": "1.0",
+  "categories": ["system"],
+  "StartAt": "Run",
+  "States": {
+    "Run": {
+      "Type": "Task",
+      "Resource": "module:listUnmatchedAttributeValues",
+      "End": true
+    }
+  },
+  "restrictions": [ { "roleId": "tymly_accessAdmin", "allows": ["*"] } ]
+}
