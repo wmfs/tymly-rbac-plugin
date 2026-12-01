@@ -1,0 +1,13 @@
+{
+  "namespace": "tymly",
+  "name": "membership-rules",
+  "version": "1.0",
+
+  "label": "Membership Rules Blueprint",
+  "author": "Tymly",
+
+  "organisation": "Tymly",
+  "description": "Gives users roles automatically from their identity provider profile attributes, with screens for a product owner and service desk",
+
+  "categories": ["tymly", "rbac"]
+}

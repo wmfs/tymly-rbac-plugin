@@ -1,0 +1,17 @@
+{
+  "plural": "membershipRules",
+  "primaryKey": ["ruleId"],
+  "description": "Gives roleId to any user whose profile attribute matches. Blueprint rules are reconciled on boot; admin rules are added at runtime.",
+  "type": "object",
+  "properties": {
+    "ruleId": { "type": "string" },
+    "attribute": { "type": "string", "description": "Profile attribute name, as returned by userInfo.attributesFromUserId()" },
+    "matchType": { "type": "string", "description": "exact, prefix or regex" },
+    "pattern": { "type": "string" },
+    "roleId": { "type": "string" },
+    "priority": { "type": "integer" },
+    "source": { "type": "string", "description": "blueprint or admin" },
+    "enabled": { "type": "boolean" }
+  },
+  "required": ["ruleId", "attribute", "matchType", "pattern", "roleId"]
+}
