@@ -1,0 +1,15 @@
+{
+  "Comment": "Grant a user a role until a given time",
+  "name": "Grant a user a role until a given time",
+  "version": "1.0",
+  "categories": ["system"],
+  "StartAt": "Run",
+  "States": {
+    "Run": {
+      "Type": "Task",
+      "Resource": "module:grantTemporaryRole",
+      "End": true
+    }
+  },
+  "restrictions": [ { "roleId": "tymly_accessAdmin", "allows": ["*"] } ]
+}

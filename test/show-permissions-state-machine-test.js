@@ -49,7 +49,45 @@ describe('RBAC Permissions State Machine', function () {
       },
       tymly_viewPermissions_1_0: {
         '*': ['tymly_rbacAdmin']
+      },
+      // membership rules
+      tymly_listAccessPolicy_1_0: {
+        '*': ['tymly_accessPolicyAdmin', 'tymly_accessAdmin']
+      },
+      tymly_setRoleInclusion_1_0: {
+        '*': ['tymly_accessPolicyAdmin']
+      },
+      tymly_resetRoleInclusion_1_0: {
+        '*': ['tymly_accessPolicyAdmin']
+      },
+      tymly_listUnmatchedAttributeValues_1_0: {
+        '*': ['tymly_accessAdmin']
+      },
+      tymly_addMembershipRule_1_0: {
+        '*': ['tymly_accessAdmin']
+      },
+      tymly_removeMembershipRule_1_0: {
+        '*': ['tymly_accessAdmin']
+      },
+      tymly_previewUserAccess_1_0: {
+        '*': ['tymly_accessAdmin', 'tymly_accessPolicyAdmin']
+      },
+      tymly_grantTemporaryRole_1_0: {
+        '*': ['tymly_accessAdmin']
       }
+    }
+  }
+
+  const accessPolicyRoles = {
+    tymly_accessAdmin: {
+      label: 'Access Admin',
+      description: 'Service desk: adds membership rules for unmatched profile values, previews a user\'s access and grants temporary roles',
+      inherits: []
+    },
+    tymly_accessPolicyAdmin: {
+      label: 'Access Policy Admin',
+      description: 'Product owner: decides which roles include which (e.g. which capabilities a persona has)',
+      inherits: []
     }
   }
 
@@ -87,7 +125,8 @@ describe('RBAC Permissions State Machine', function () {
           label: 'rbac-admin',
           description: 'RBAC administrator',
           inherits: []
-        }
+        },
+        ...accessPolicyRoles
       })
     })
 
@@ -129,7 +168,8 @@ describe('RBAC Permissions State Machine', function () {
           label: 'fs-officer',
           description: 'Fire Safety Officer',
           inherits: []
-        }
+        },
+        ...accessPolicyRoles
       })
     })
   })
