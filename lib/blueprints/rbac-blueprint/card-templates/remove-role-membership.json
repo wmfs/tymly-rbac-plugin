@@ -2,15 +2,11 @@
   "templateMeta": {
     "name": "remove-role-membership",
     "title": "Remove Role Membership",
+    "subtitle": "{{ data.roleId }} - {{ data.memberId }} - {{ data.memberType }}",
     "category": "system"
   },
   "type": "AdaptiveCard",
   "body": [
-    {
-      "type": "Jumbotron",
-      "title": "Remove Role Membership",
-      "subtitle": "{{ data.roleId }} - {{ data.memberId }} - {{ data.memberType }}"
-    },
     {
       "type": "TextBlock",
       "spacing": "large",
