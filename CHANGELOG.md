@@ -1,3 +1,29 @@
+## [1.38.0](https://github.com/wmfs/tymly-rbac-plugin/compare/v1.37.0...v1.38.0) (2026-12-15)
+
+### New Feature(s) :rocket:
+
+* [sc-35335] Card titles and headings move to templateMeta for the page header ([#571](https://github.com/wmfs/tymly-rbac-plugin/issues/571)) ([b210b1c](https://github.com/wmfs/tymly-rbac-plugin/commit/b210b1c6e2e1d8d9545263d77ef2d2a51326282f))
+
+### Build system dependencies :hammer:
+
+* **deps-dev:** update dependency @wmfs/tymly to v1.325.0 ([#557](https://github.com/wmfs/tymly-rbac-plugin/issues/557)) ([ba0f353](https://github.com/wmfs/tymly-rbac-plugin/commit/ba0f3532bbebde380fa833ffadba17d05b771510))
+* **deps-dev:** update dependency @wmfs/tymly to v1.326.0 ([#558](https://github.com/wmfs/tymly-rbac-plugin/issues/558)) ([be60de2](https://github.com/wmfs/tymly-rbac-plugin/commit/be60de22c592b1a4272fb6cfe835d5cc11d8f386))
+* **deps-dev:** update dependency @wmfs/tymly to v1.327.0 ([#559](https://github.com/wmfs/tymly-rbac-plugin/issues/559)) ([c9500da](https://github.com/wmfs/tymly-rbac-plugin/commit/c9500dacf04e74343f39b203842d8fb1da358ca1))
+* **deps-dev:** update dependency @wmfs/tymly to v1.328.0 ([#560](https://github.com/wmfs/tymly-rbac-plugin/issues/560)) ([1fa8c96](https://github.com/wmfs/tymly-rbac-plugin/commit/1fa8c963db2f22c63e30e4f31213ba1abc507039))
+* **deps-dev:** update dependency @wmfs/tymly to v1.328.1 ([#561](https://github.com/wmfs/tymly-rbac-plugin/issues/561)) ([7ad9269](https://github.com/wmfs/tymly-rbac-plugin/commit/7ad926913d0d8f82b60f4e91033012ae9dab6851))
+* **deps-dev:** update dependency @wmfs/tymly to v1.329.0 ([#562](https://github.com/wmfs/tymly-rbac-plugin/issues/562)) ([f3941e1](https://github.com/wmfs/tymly-rbac-plugin/commit/f3941e1c45826fb90d78839533d64eb6334cbb05))
+* **deps-dev:** update dependency @wmfs/tymly to v1.333.0 ([#563](https://github.com/wmfs/tymly-rbac-plugin/issues/563)) ([582fe52](https://github.com/wmfs/tymly-rbac-plugin/commit/582fe524aa7535aaaff003546e55f650b09446f9))
+* **deps-dev:** update dependency @wmfs/tymly to v1.334.0 ([#567](https://github.com/wmfs/tymly-rbac-plugin/issues/567)) ([2664fc9](https://github.com/wmfs/tymly-rbac-plugin/commit/2664fc9f930f2aaa40c41daf9e52828e3567e434))
+* **deps-dev:** update dependency chai-as-promised to v8 ([#431](https://github.com/wmfs/tymly-rbac-plugin/issues/431)) ([9d044c8](https://github.com/wmfs/tymly-rbac-plugin/commit/9d044c850f4cace7a53459eacc22eca9a1e886e9))
+* **deps-dev:** update dependency cz-conventional-changelog to v6 ([#568](https://github.com/wmfs/tymly-rbac-plugin/issues/568)) ([1c040ba](https://github.com/wmfs/tymly-rbac-plugin/commit/1c040ba9fef3f1cb516ecc02d2e500e35fd6b7e4))
+* **deps-dev:** update dependency semantic-release to v26 ([#569](https://github.com/wmfs/tymly-rbac-plugin/issues/569)) ([dce4369](https://github.com/wmfs/tymly-rbac-plugin/commit/dce4369d039f2b936a7030606cb59cb8029c8eca))
+* **deps-dev:** update devdependencies (non-major) ([#570](https://github.com/wmfs/tymly-rbac-plugin/issues/570)) ([f0b7958](https://github.com/wmfs/tymly-rbac-plugin/commit/f0b795881f92b47dff7f01ef09121933650644a1))
+
+### CICD Configuration Changes :construction_worker:
+
+* add tymly-ci commit check [sc-34622] ([b3d89ee](https://github.com/wmfs/tymly-rbac-plugin/commit/b3d89ee1b5f7954f7012edfbc476c6d05a7e8a83))
+* use wmfs/tymly-ci@1 [sc-34622] ([#565](https://github.com/wmfs/tymly-rbac-plugin/issues/565)) ([7af1d79](https://github.com/wmfs/tymly-rbac-plugin/commit/7af1d79c7bcac816bf4516ae66e0ef90c6bd2948))
+
 ## [1.37.0](https://github.com/wmfs/tymly-rbac-plugin/compare/v1.36.0...v1.37.0) (2026-11-03)
 
 ### Build system dependencies :hammer:
