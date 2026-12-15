@@ -7,10 +7,6 @@
   "type": "AdaptiveCard",
   "body": [
     {
-      "type": "Jumbotron",
-      "title": "View Role Memberships"
-    },
-    {
       "id": "roleMembershipsTable",
       "type": "Table",
       "showLaunches": true,
