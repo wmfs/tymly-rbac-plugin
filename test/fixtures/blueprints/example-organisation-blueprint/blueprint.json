@@ -1,0 +1,10 @@
+{
+  "namespace": "exampleOrg",
+  "name": "example-organisation",
+  "version": "1.0",
+  "label": "Example organisation",
+  "author": "Tymly",
+  "organisation": "Example",
+  "description": "Example organisation blueprint: personas and the membership rules that place people in them",
+  "categories": ["rbac"]
+}

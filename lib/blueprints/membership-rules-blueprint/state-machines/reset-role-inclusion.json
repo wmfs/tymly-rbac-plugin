@@ -1,0 +1,15 @@
+{
+  "Comment": "Return a role inclusion to its shipped default",
+  "name": "Return a role inclusion to its shipped default",
+  "version": "1.0",
+  "categories": ["system"],
+  "StartAt": "Run",
+  "States": {
+    "Run": {
+      "Type": "Task",
+      "Resource": "module:resetRoleInclusion",
+      "End": true
+    }
+  },
+  "restrictions": [ { "roleId": "tymly_accessPolicyAdmin", "allows": ["*"] } ]
+}

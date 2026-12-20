@@ -1,0 +1,15 @@
+{
+  "Comment": "List role inclusions and membership rules",
+  "name": "List role inclusions and membership rules",
+  "version": "1.0",
+  "categories": ["system"],
+  "StartAt": "Run",
+  "States": {
+    "Run": {
+      "Type": "Task",
+      "Resource": "module:listAccessPolicy",
+      "End": true
+    }
+  },
+  "restrictions": [ { "roleId": "tymly_accessPolicyAdmin", "allows": ["*"] },{ "roleId": "tymly_accessAdmin", "allows": ["*"] } ]
+}

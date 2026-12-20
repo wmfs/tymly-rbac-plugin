@@ -12,6 +12,25 @@
     },
     "memberId": {
       "type": "string"
+    },
+    "source": {
+      "type": "string",
+      "description": "blueprint (shipped in a template role) or admin (changed at runtime). Blueprint role-to-role rows are reconciled on boot; admin rows are never overwritten."
+    },
+    "revoked": {
+      "type": "boolean",
+      "description": "An admin override that switches off a shipped role-to-role membership"
+    },
+    "expiresAt": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Temporary memberships stop counting after this time"
+    },
+    "reason": {
+      "type": "string"
+    },
+    "grantedBy": {
+      "type": "string"
     }
   },
   "required": ["roleId", "memberType", "memberId"]

@@ -1,0 +1,10 @@
+{
+  "namespace": "expensesExample",
+  "name": "example-expenses",
+  "version": "1.0",
+  "label": "Expenses (example feature)",
+  "author": "Tymly",
+  "organisation": "Example",
+  "description": "Example feature blueprint: ships capability roles, suggests default personas, restricts state machines to capabilities only",
+  "categories": ["rbac"]
+}

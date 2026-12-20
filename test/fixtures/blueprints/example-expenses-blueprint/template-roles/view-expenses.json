@@ -1,0 +1,1 @@
+{ "label": "View expenses", "description": "Read submitted expense claims", "includedIn": ["exampleOrg_financeOfficer", "exampleOrg_engineer"] }

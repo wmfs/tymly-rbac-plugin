@@ -1,0 +1,7 @@
+{
+  "role": "financeOfficer",
+  "attribute": "groups",
+  "match": {
+    "exact": ["finance-team"]
+  }
+}

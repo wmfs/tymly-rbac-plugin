@@ -1,0 +1,18 @@
+{
+  "Comment": "Approve an expense claim",
+  "name": "Approve an expense claim",
+  "version": "1.0",
+  "instigators": ["user"],
+  "StartAt": "Logging",
+  "States": {
+    "Logging": {
+      "Type": "Task",
+      "Resource": "module:logging",
+      "ResourceConfig": { "template": "Approve an expense claim" },
+      "End": true
+    }
+  },
+  "restrictions": [
+    { "roleId": "expensesExample_approveExpenses", "allows": ["*"] }
+  ]
+}

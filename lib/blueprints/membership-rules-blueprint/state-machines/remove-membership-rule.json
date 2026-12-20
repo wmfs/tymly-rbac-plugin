@@ -1,0 +1,15 @@
+{
+  "Comment": "Remove a membership rule added at runtime",
+  "name": "Remove a membership rule added at runtime",
+  "version": "1.0",
+  "categories": ["system"],
+  "StartAt": "Run",
+  "States": {
+    "Run": {
+      "Type": "Task",
+      "Resource": "module:removeMembershipRule",
+      "End": true
+    }
+  },
+  "restrictions": [ { "roleId": "tymly_accessAdmin", "allows": ["*"] } ]
+}

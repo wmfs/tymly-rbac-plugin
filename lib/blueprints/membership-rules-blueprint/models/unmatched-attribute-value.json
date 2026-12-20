@@ -1,0 +1,15 @@
+{
+  "plural": "unmatchedAttributeValues",
+  "primaryKey": ["attribute", "value"],
+  "description": "Attribute values seen at login that no rule matched (for attributes with queueUnmatched): the service desk queue",
+  "type": "object",
+  "properties": {
+    "attribute": { "type": "string" },
+    "value": { "type": "string" },
+    "timesSeen": { "type": "integer" },
+    "lastUserId": { "type": "string" },
+    "firstSeen": { "type": "string", "format": "date-time" },
+    "lastSeen": { "type": "string", "format": "date-time" }
+  },
+  "required": ["attribute", "value"]
+}

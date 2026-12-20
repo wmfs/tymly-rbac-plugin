@@ -1,0 +1,10 @@
+{
+  "attribute": "title",
+  "label": "Job title",
+  "queueUnmatched": true,
+  "normalise": [
+    { "pattern": "^'+", "with": "" },
+    { "pattern": "\\s+(Temporary|Temp|Job Share|Secondment)$", "with": "" },
+    { "pattern": "^Snr\\b", "with": "Senior" }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "role": "engineer",
+  "attribute": "title",
+  "priority": 100,
+  "match": {
+    "regex": ["^(?:Senior |Lead )?Engineer(?: {office}| Support {office})?$"]
+  }
+}
