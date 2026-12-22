@@ -1,3 +1,13 @@
+## [1.39.0](https://github.com/wmfs/tymly-rbac-plugin/compare/v1.38.0...v1.39.0) (2026-12-22)
+
+### New Feature(s) :rocket:
+
+* [sc-35263] Rename Action.ApiLookup to Action.Execute; gallery examples of each use ([#573](https://github.com/wmfs/tymly-rbac-plugin/issues/573)) ([fd4b74c](https://github.com/wmfs/tymly-rbac-plugin/commit/fd4b74c89ae2773e3122369487559425f3816ab9))
+
+### Build system dependencies :hammer:
+
+* **deps-dev:** update dependency @wmfs/tymly to v1.337.0 ([#572](https://github.com/wmfs/tymly-rbac-plugin/issues/572)) ([a65451c](https://github.com/wmfs/tymly-rbac-plugin/commit/a65451cd74751cfcfbaf2f4910369aec84103b6a))
+
 ## [1.38.0](https://github.com/wmfs/tymly-rbac-plugin/compare/v1.37.0...v1.38.0) (2026-12-15)
 
 ### New Feature(s) :rocket:
