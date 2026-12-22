@@ -30,7 +30,7 @@
               "text": "{{ data.totalHits || 0 }} result{{ data.totalHits === 1 ? '' : 's' }}"
             },
             {
-              "type": "Action.ApiLookup",
+              "type": "Action.Execute",
               "title": "Search",
               "stateMachineName": "tymly_searchPermissions_1_0",
               "input": {
